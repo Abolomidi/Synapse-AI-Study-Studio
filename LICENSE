@@ -1,0 +1,23 @@
+Proprietary Software License — Synapse
+
+Copyright (c) 2026 Abolfazl Omidi. All rights reserved.
+
+Synapse is proprietary, closed-source software. Only compiled official binary
+installers are distributed through this repository's Releases page.
+
+1. Permitted Use
+   You may download, install, and use the official compiled Synapse desktop
+   binaries for personal, educational, or academic evaluation purposes.
+
+2. Restrictions
+   Without prior written permission from the copyright holder (Abolfazl Omidi),
+   you may not:
+   - Reverse engineer, decompile, disassemble, or extract source code from the
+     distributed binaries;
+   - Redistribute, resell, sublicense, or host modified builds of Synapse;
+   - Remove or alter copyright notices, branding, or attribution.
+
+3. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
