@@ -17,7 +17,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/Abolomidi/Synapse/releases/latest"><strong>Download Latest Release</strong></a>
+    <a href="https://github.com/Abolomidi/Synapse-AI-Study-Studio/releases/latest"><strong>Download Latest Release</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="#visual-tour">Visual Tour</a>
     &nbsp;&middot;&nbsp;
@@ -33,13 +33,13 @@
 
 **Synapse** is a cross-platform, offline-first desktop studio built for students, researchers, and instructors. It unifies native multi-format document reading, live fullscreen slide presentation tools, multi-model AI tutoring, hands-free bilingual voice control, local computer-vision hand gestures, procedural ambient soundscapes with active noise isolation, and active-recall exam preparation inside one lightweight Rust/Tauri native shell.
 
-> **Distribution Notice:** Synapse is proprietary closed-source software. This repository distributes **official compiled desktop installers only** via [GitHub Releases](https://github.com/Abolomidi/Synapse/releases/latest).
+> **Distribution Notice:** Synapse is proprietary closed-source software. This repository distributes **official compiled desktop installers only** via [GitHub Releases](https://github.com/Abolomidi/Synapse-AI-Study-Studio/releases/latest).
 
 ---
 
 ## Download Installers
 
-Grab the latest verified binary for your operating system from the **[Releases Page](https://github.com/Abolomidi/Synapse/releases/latest)**:
+Grab the latest verified binary for your operating system from the **[Releases Page](https://github.com/Abolomidi/Synapse-AI-Study-Studio/releases/latest)**:
 
 | Operating System | Package Format | Architecture | Notes |
 | :--- | :--- | :--- | :--- |
